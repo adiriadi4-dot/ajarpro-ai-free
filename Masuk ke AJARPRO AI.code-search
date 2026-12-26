@@ -1,0 +1,4 @@
+# Query: Masuk ke AJARPRO AI
+# ContextLines: 1
+
+export function SupabaseAuthBar() { return null; }
